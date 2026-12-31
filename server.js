@@ -16,7 +16,7 @@ const discoverRoutes = require("./routes/discoverRoutes"); // NEW: books, recipe
 const adminRoutes = require("./routes/adminRoutes");
 
 const app = express();
-const Port = 5000;
+const Port = process.env.PORT || 5000;
 
 app.use(express.json());
 app.use(cors());
