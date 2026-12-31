@@ -35,7 +35,7 @@ app.use("/api/courses", courseRoutes);
 app.use("/api/extension", extensionRoutes);
 app.use("/api/notifications", notificationRoutes);
 app.use("/api/products", productRoutes);
-app.use("/api/discover", discoverRoutes); // NEW
+app.use("/api/discover", discoverRoutes);
 app.use("/api/admin", adminRoutes);
 
 const startServer = async () => {
