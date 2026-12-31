@@ -6,7 +6,7 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 require("dotenv").config();
 
 const mongoose = require("mongoose");
-const User = require("../models/User");
+const User = require("../models/user");
 
 const updateUserRoles = async () => {
   try {

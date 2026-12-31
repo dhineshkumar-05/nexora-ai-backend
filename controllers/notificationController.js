@@ -1,7 +1,7 @@
 
 const mongoose = require("mongoose");
 const Notification = require("../models/Notification");
-const User = require("../models/User");
+const User = require("../models/user");
 
 // Get all notifications
 const getNotifications = async (req, res) => {

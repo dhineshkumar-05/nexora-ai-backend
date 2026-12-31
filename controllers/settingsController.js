@@ -1,5 +1,5 @@
 
-const User = require("../models/User");
+const User = require("../models/user");
 
 // Get user settings
 const getSettings = async (req, res) => {

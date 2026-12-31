@@ -1,5 +1,5 @@
 
-const User = require("../models/User");
+const User = require("../models/user");
 const BrowserSearch = require("../models/BrowserSearch");
 
 // Get admin dashboard statistics

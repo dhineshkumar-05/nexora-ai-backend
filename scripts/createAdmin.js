@@ -7,7 +7,7 @@ const bcrypt = require("bcryptjs");
 const readline = require("readline");
 
 const connectDB = require("../config/db");
-const User = require("../models/User");
+const User = require("../models/user");
 
 const rl = readline.createInterface({
   input: process.stdin,
